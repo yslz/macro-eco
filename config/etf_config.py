@@ -48,3 +48,18 @@ PREDICTION_CONFIG = {
     'horizon_medium': 90,  # 中期预测：90 天
     'backtest_years': 10,  # 回测年数：10 年
 }
+
+# 美股行业 ETF 列表 (11 个标准行业)
+US_SECTOR_ETF_LIST = {
+    'XLK': '科技行业 ETF',
+    'XLF': '金融行业 ETF',
+    'XLV': '医疗健康 ETF',
+    'XLY': '非必需消费 ETF',
+    'XLP': '必需消费 ETF',
+    'XLE': '能源行业 ETF',
+    'XLI': '工业行业 ETF',
+    'XLB': '材料行业 ETF',
+    'XLRE': '房地产 ETF',
+    'XLU': '公用事业 ETF',
+    'XLC': '通讯服务 ETF',
+}
